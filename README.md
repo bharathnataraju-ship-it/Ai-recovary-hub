@@ -1,2 +1,2 @@
-# Ai-recovary-hub
-Ai recavory hub
+# intprojectai
+
